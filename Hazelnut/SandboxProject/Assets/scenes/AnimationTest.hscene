@@ -1,0 +1,3207 @@
+Scene: AnimationTest
+Entities:
+  - Entity: 58761860920294536
+    Domain: Client
+    TagComponent:
+      Tag: Tiles
+    Parent: 2606340087107202723
+    Children:
+      []
+    TransformComponent:
+      Position: [-19, -0.00100000005, -19]
+      Rotation: [0, 0, 0]
+      Scale: [2, 1, 2]
+    TileRendererComponent:
+      StaticMesh: 17810696831416626779
+      Width: 20
+      Height: 20
+      MaterialCount: 1
+      Materials:
+        - MaterialIndex: 0
+          MaterialTable:
+            0: 6962722389584862631
+  - Entity: 127202571187860916
+    Domain: Client
+    TagComponent:
+      Tag: control-foot-roll.l
+    Parent: 16594661301305067360
+    Children:
+      - Handle: 15477453378445958461
+      - Handle: 3655470710020688235
+    TransformComponent:
+      Position: [-8.85797435e-10, 0.213436022, -8.66922534e-10]
+      Rotation: [0.803619146, 0.0001912117, 3.14114308]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 331677591533185891
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-16, 0, -18.148325]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 332835240436804294
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, 15.9999981]
+      Rotation: [0, -1.57045102, 0]
+      Scale: [0.999993026, 1, 0.999993026]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 459857267298595948
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 4.80000019]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 1.75, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 649257299771961519
+    Domain: Client
+    TagComponent:
+      Tag: Wall Collider
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 2, 18.3999996]
+      Rotation: [0, -0, 0]
+      Scale: [38, 4, 1]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0
+  - Entity: 797940996732318167
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 3.20000005]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 1.25, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 981327728349531774
+    Domain: Client
+    TagComponent:
+      Tag: Ammo Box
+    Parent: 0
+    Children:
+      - Handle: 13530256278822637030
+    TransformComponent:
+      Position: [6.51613235, 2.50143361, 6.33771133]
+      Rotation: [3.14159274, 0.749221921, 3.14159274]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 15158814570223635596
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 1
+      LayerID: 2
+      EnableDynamicTypeChange: true
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    BoxColliderComponent:
+      Offset: [0, 0.200000003, 0]
+      HalfSize: [0.200000003, 0.200000003, 0.200000003]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 1030159125777329199
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [13.9575491, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 1046480301266298484
+    Domain: Client
+    TagComponent:
+      Tag: Wall Collider
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 2, -18.3999996]
+      Rotation: [0, -0, 0]
+      Scale: [38, 4, 1]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0
+  - Entity: 1082620060788506308
+    Domain: Client
+    TagComponent:
+      Tag: control-heel-roll.r
+    Parent: 9324726309280854166
+    Children:
+      - Handle: 9773887744276412732
+      - Handle: 16229525576276209724
+    TransformComponent:
+      Position: [1.90583336e-08, 0.362832546, -6.00926142e-10]
+      Rotation: [0, 2.38418579e-07, 2.93772817]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 1161324507303753496
+    Domain: Client
+    TagComponent:
+      Tag: chest
+    Parent: 9882792735733865460
+    Children:
+      - Handle: 18070445635192166878
+      - Handle: 14607073299430648290
+      - Handle: 11717287338654212657
+      - Handle: 14639478740971843636
+    TransformComponent:
+      Position: [-9.63280197e-23, 0.374987841, 1.77635684e-15]
+      Rotation: [0.0653283596, -0.00611615181, 0.00508165359]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 1191081748078984977
+    Domain: Client
+    TagComponent:
+      Tag: Leg
+    Parent: 15027096027435302813
+    Children:
+      []
+    TransformComponent:
+      Position: [-1.35256672, 0.404298306, -0.602671623]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.188693747, 0.781361878, 0.190883815]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 1409539034588468657
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, -14]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 1477186251684523588
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, -4.00000095]
+      Rotation: [0, -1.57045102, 0]
+      Scale: [0.999997675, 1, 0.999997675]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 1493697703386730572
+    Domain: Client
+    TagComponent:
+      Tag: Player
+    Parent: 0
+    Children:
+      - Handle: 7495438870351659624
+      - Handle: 8903357111601023763
+      - Handle: 8592348454484705267
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    ScriptComponent:
+      ScriptID: 1282442721
+      ScriptName: ThirdPersonExample.PlayerControllerAnimated
+      Fields:
+        - ID: 3163336307
+          Name: LookAt
+          Type: Entity
+          Value: 0
+        - ID: 2229128288
+          Name: Camera
+          Type: Entity
+          Value: 12099340942764675134
+        - ID: 695914372
+          Name: JumpPower
+          Type: Float
+          Value: 3
+        - ID: 433403974
+          Name: HandSlot
+          Type: Entity
+          Value: 16967796434221657262
+        - ID: 894593539
+          Name: BulletPrefab
+          Type: Prefab
+          Value: 12664526321608038957
+        - ID: 2216027855
+          Name: Ammo
+          Type: Int
+          Value: 0
+        - ID: 3700212292
+          Name: RotationSpeed
+          Type: Float
+          Value: 10
+        - ID: 662838169
+          Name: InteractPrefab
+          Type: Prefab
+          Value: 10020883473318137388
+    AnimationComponent:
+      AnimationGraph: 14134065128092833809
+      GraphInputs:
+        3909404985: false
+        3705526129: 0
+        1460529976: false
+        599288656: [0, 1, 0.899999976]
+        205735133: true
+        69824926: false
+    CharacterControllerComponent:
+      Layer: 1
+      DisableGravity: false
+      ControlMovementInAir: true
+      ControlRotationInAir: true
+      SlopeLimit: 45
+      StepOffset: 0.119999997
+    CapsuleColliderComponent:
+      Radius: 0.5
+      HalfHeight: 0.600000024
+      Offset: [0, 1.04999995, 0]
+      Friction: 0.5
+      Restitution: 0.150000006
+    AudioListenerComponent:
+      Active: true
+      ConeInnerAngleInRadians: 6.28318501
+      ConeOuterAngleInRadians: 6.28318501
+      ConeOuterGain: 0
+  - Entity: 1506508673206119835
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 5.19999981]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 1.875, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 1938034618234059292
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-8, 0, -18.148325]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 1977054952732769512
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, -7.98736572]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.999993384, 1, 0.999993384]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 2159476371152905152
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 2]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 0.875, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 2181607036035318938
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [12, 0, 18.1499996]
+      Rotation: [-3.1415925, -8.74227766e-08, -3.1415925]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 2344752816238861133
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-4, 0, -18.148325]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 2606340087107202723
+    Domain: Client
+    TagComponent:
+      Tag: Floor
+    Parent: 0
+    Children:
+      - Handle: 58761860920294536
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
+    BoxColliderComponent:
+      Offset: [0, -0.5, 0]
+      HalfSize: [19, 0.5, 19]
+      Friction: 0.5
+      Restitution: 0
+  - Entity: 2725508971951861895
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 0.25, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 2781844210467976708
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [8, 0, -18.148325]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 2784723905462338764
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 7.4000001]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 2.5, 0.200000003]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 3037636311278161333
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [16, 0, -18.148325]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 3102621491406270083
+    Domain: Client
+    TagComponent:
+      Tag: kneeIK.l
+    Parent: 6572058614077738735
+    Children:
+      []
+    TransformComponent:
+      Position: [0.17094487, 0.292310208, 0.57581228]
+      Rotation: [1.57079625, -2.38418579e-07, -4.76837158e-07]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 3230616889331275695
+    Domain: Client
+    TagComponent:
+      Tag: lowerleg.r
+    Parent: 12609691079273350418
+    Children:
+      - Handle: 8347257189325128918
+    TransformComponent:
+      Position: [1.18881669e-08, 0.22707741, -2.32074839e-08]
+      Rotation: [0.555116415, -2.38418579e-07, 2.38418579e-07]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 3313472887935907014
+    Domain: Client
+    TagComponent:
+      Tag: Wall_window_closed
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [4, 0, 18.1499996]
+      Rotation: [-3.1415925, -8.74227766e-08, -3.1415925]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 18134401423384770021
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 3523624323438129379
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-9.30368328, 0, 3.5999999]
+      Rotation: [0, 0, 0]
+      Scale: [2, 2.5, 2.0999999]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 3550504815254496619
+    Domain: Client
+    TagComponent:
+      Tag: handslot.l
+    Parent: 4401078815566714082
+    Children:
+      []
+    TransformComponent:
+      Position: [5.13851184e-10, 0.0961250588, -0.0575000048]
+      Rotation: [2.38418579e-07, 0, -1.57079637]
+      Scale: [0.99999994, 0.99999994, 0.99999994]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 3655470710020688235
+    Domain: Client
+    TagComponent:
+      Tag: IK-foot.l
+    Parent: 127202571187860916
+    Children:
+      []
+    TransformComponent:
+      Position: [1.56406958e-08, 0.16564998, -1.42205447e-08]
+      Rotation: [-3.1415925, -4.76837158e-07, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 3695052640566651513
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, -1.84318542]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 4001935041255711294
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 5.5999999]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 2, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 4160046020795231369
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-14, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 4243487176712850036
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, -3.98736763]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.999993384, 1, 0.999993384]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 4250791800321271395
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-16, 6.29425049e-05, 18.1499996]
+      Rotation: [-3.1415925, -8.74227766e-08, -3.1415925]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 4401078815566714082
+    Domain: Client
+    TagComponent:
+      Tag: hand.l
+    Parent: 6559973501480242678
+    Children:
+      - Handle: 3550504815254496619
+    TransformComponent:
+      Position: [-1.687539e-14, 0.0738258883, -1.19209417e-07]
+      Rotation: [-0.846636295, -0.497582197, 0.55710578]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 4424440315009633758
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-6.14999962, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 4576669090783549313
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1498528, 0, 13.9999981]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 4879308252468223946
+    Domain: Client
+    TagComponent:
+      Tag: Knight_Body
+    Parent: 7495438870351659624
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+    SubmeshComponent:
+      AssetID: 10507952110125455248
+      SubmeshIndex: 2
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 4997183095669577394
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 8.01263428]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.999988735, 1, 0.999988735]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 5041750852043872463
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 0.800000012]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 0.5, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 5231453159015782375
+    Domain: Client
+    TagComponent:
+      Tag: Target_stand_B
+    Parent: 0
+    Children:
+      []
+    TransformComponent:
+      Position: [-7.17112017, 5.60879707e-05, -12.0659218]
+      Rotation: [0, -0.0872664601, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 12576614770624510448
+      MaterialTable:
+        0: 0
+      Visible: true
+    MeshColliderComponent:
+      UseSharedShape: false
+      Friction: 0.5
+      Restitution: 0.150000006
+      CollisionComplexity: "\x00"
+  - Entity: 5537508282407460607
+    Domain: Client
+    TagComponent:
+      Tag: handIK.r
+    Parent: 6572058614077738735
+    Children:
+      []
+    TransformComponent:
+      Position: [-0.510843754, 0.788312018, 0.059736874]
+      Rotation: [-3.13912106, 1.4203341, 0.00212550163]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 5564373501537622499
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, -11.9873648]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.999995649, 1, 0.999995649]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 5808970889242977559
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 1.20000005]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 0.625, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 6336354594740988978
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, 11.9999981]
+      Rotation: [0, -1.57045102, 0]
+      Scale: [0.999993026, 1, 0.999993026]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 6383796777251275958
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 14.260107]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 6492465818085099380
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_B
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, -18.1452389]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 7209251785265234620
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 6492726540586921117
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, -8]
+      Rotation: [0, -1.57045102, 0]
+      Scale: [0.999997675, 1, 0.999997675]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 6551119939566787299
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, -5.84318542]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 6555846379222378124
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_B
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 7209251785265234620
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 6559973501480242678
+    Domain: Client
+    TagComponent:
+      Tag: wrist.l
+    Parent: 8257942984178061227
+    Children:
+      - Handle: 4401078815566714082
+    TransformComponent:
+      Position: [5.125532e-09, 0.26004383, -2.16100517e-07]
+      Rotation: [-4.76837158e-07, 0, 0.0533225536]
+      Scale: [0.999999881, 0.999999881, 0.999999881]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 6572058614077738735
+    Domain: Client
+    TagComponent:
+      Tag: root
+    Parent: 7495438870351659624
+    Children:
+      - Handle: 9544283446609898861
+      - Handle: 3102621491406270083
+      - Handle: 17041084971311886208
+      - Handle: 8477326812679929132
+      - Handle: 9324726309280854166
+      - Handle: 12669813420630604884
+      - Handle: 16701721384991198917
+      - Handle: 10231691038815274199
+      - Handle: 5537508282407460607
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 2.38418579e-07, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 6600609313812808451
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-8, 0, 18.1499996]
+      Rotation: [-3.1415925, -8.74227766e-08, -3.1415925]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 6640044406440491631
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      - Handle: 9445228670875928029
+    TransformComponent:
+      Position: [18.1498528, 0, -14]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 6757707455552610226
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1498528, 0, -2]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 6946061746733630155
+    Domain: Client
+    TagComponent:
+      Tag: Knight_LegRight
+    Parent: 7495438870351659624
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+    SubmeshComponent:
+      AssetID: 10507952110125455248
+      SubmeshIndex: 5
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 7135799063973727480
+    Domain: Client
+    TagComponent:
+      Tag: IK-toe.l
+    Parent: 16594661301305067360
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 7212738143169438930
+    Domain: Client
+    TagComponent:
+      Tag: upperleg.l
+    Parent: 9544283446609898861
+    Children:
+      - Handle: 16757775942952571430
+    TransformComponent:
+      Position: [0.170945048, 0.11358726, 1.70270624e-08]
+      Rotation: [3.10722089, -0.144760847, 0.170583725]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 7259978823533297847
+    Domain: Client
+    TagComponent:
+      Tag: Dummy_base
+    Parent: 0
+    Children:
+      []
+    TransformComponent:
+      Position: [7.51924753, 2.5, 11.0040007]
+      Rotation: [0, 2.8972466, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 12595651368961715538
+      MaterialTable:
+        0: 0
+      Visible: true
+    CapsuleColliderComponent:
+      Radius: 0.5
+      HalfHeight: 0.600000024
+      Offset: [0, 1.10000002, 0]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 7307080531487875209
+    Domain: Client
+    TagComponent:
+      Tag: hand.r
+    Parent: 7725765137946447276
+    Children:
+      - Handle: 16967796434221657262
+    TransformComponent:
+      Position: [1.687539e-14, 0.0738258883, -1.19209282e-07]
+      Rotation: [2.2977984, 2.75456166, 2.45463777]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 7363945183348044890
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, -0.400000006]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 0.125, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 7495438870351659624
+    Domain: Client
+    TagComponent:
+      Tag: Knight
+    Parent: 1493697703386730572
+    Children:
+      - Handle: 9786150482489758660
+      - Handle: 16358617099102995255
+      - Handle: 4879308252468223946
+      - Handle: 9386482344517441907
+      - Handle: 11436574948097088969
+      - Handle: 6946061746733630155
+      - Handle: 6572058614077738735
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    MeshComponent:
+      AssetID: 10507952110125455248
+  - Entity: 7517104796332736089
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 1.60000002]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 0.75, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 7534904012252567617
+    Domain: Client
+    TagComponent:
+      Tag: Leg
+    Parent: 15027096027435302813
+    Children:
+      []
+    TransformComponent:
+      Position: [1.35301113, 0.404298306, -0.601737022]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.188693747, 0.781361878, 0.190883815]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 7725765137946447276
+    Domain: Client
+    TagComponent:
+      Tag: wrist.r
+    Parent: 8436304259654942333
+    Children:
+      - Handle: 7307080531487875209
+    TransformComponent:
+      Position: [-5.12551779e-09, 0.26004383, -2.16105633e-07]
+      Rotation: [-4.76837158e-07, 0, -0.0533225536]
+      Scale: [0.999999881, 0.999999881, 0.999999881]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 7861100911325252569
+    Domain: Client
+    TagComponent:
+      Tag: IK-foot.r
+    Parent: 9773887744276412732
+    Children:
+      []
+    TransformComponent:
+      Position: [7.39526884e-10, 0.165649995, 3.75036251e-08]
+      Rotation: [-3.1415925, -4.76837158e-07, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 8114350021189532570
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_B
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 7209251785265234620
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 8127668628542365536
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 3.5999999]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 1.375, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 8163190694553236411
+    Domain: Client
+    TagComponent:
+      Tag: Bench
+    Parent: 15027096027435302813
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0.904488921, 0.0103607178]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [1.47051179, 0.180785492, 2.9882741]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 8214909945271830051
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, 3.99999809]
+      Rotation: [0, -1.57045102, 0]
+      Scale: [0.999995291, 1, 0.999995291]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 8257942984178061227
+    Domain: Client
+    TagComponent:
+      Tag: lowerarm.l
+    Parent: 18070445635192166878
+    Children:
+      - Handle: 6559973501480242678
+    TransformComponent:
+      Position: [-5.18980414e-10, 0.241897285, 4.47990223e-09]
+      Rotation: [2.38418579e-07, 2.38418579e-07, -1.03501821]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 8347257189325128918
+    Domain: Client
+    TagComponent:
+      Tag: foot.r
+    Parent: 3230616889331275695
+    Children:
+      - Handle: 15388471343640443282
+    TransformComponent:
+      Position: [1.49011585e-08, 0.14943707, 3.72558917e-09]
+      Rotation: [-1.20851278, 0.17937851, -0.14503026]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 8405197348491263585
+    Domain: Client
+    TagComponent:
+      Tag: foot.l
+    Parent: 16757775942952571430
+    Children:
+      - Handle: 14027546157130849843
+    TransformComponent:
+      Position: [-1.49011568e-08, 0.14943707, 3.72565978e-09]
+      Rotation: [-1.16482878, -0.306714058, 0.308200598]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 8436304259654942333
+    Domain: Client
+    TagComponent:
+      Tag: lowerarm.r
+    Parent: 14607073299430648290
+    Children:
+      - Handle: 7725765137946447276
+    TransformComponent:
+      Position: [1.23674226e-09, 0.241897285, 3.62011621e-09]
+      Rotation: [2.38418579e-07, -4.76837158e-07, 1.08888459]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 8477326812679929132
+    Domain: Client
+    TagComponent:
+      Tag: kneeIK.r
+    Parent: 6572058614077738735
+    Children:
+      []
+    TransformComponent:
+      Position: [-0.170945123, 0.292310208, 0.575812161]
+      Rotation: [1.57079625, -2.38418579e-07, 2.38418579e-07]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 8497952458841622487
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 6.4000001]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 2.25, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 8592348454484705267
+    Domain: Client
+    TagComponent:
+      Tag: Player Pickup
+    Parent: 1493697703386730572
+    Children:
+      []
+    TransformComponent:
+      Position: [0.00128173642, 0.0569643974, 0.473012477]
+      Rotation: [0, -0, 0]
+      Scale: [0.100000001, 0.100000001, 0.100000001]
+    ScriptComponent:
+      ScriptID: 3666860603
+      ScriptName: ThirdPersonExample.Trigger
+      Fields:
+        - ID: 3889722384
+          Name: Player
+          Type: Entity
+          Value: 1493697703386730572
+        - ID: 2606527107
+          Name: TriggerTag
+          Type: String
+          Value: Pickup
+    RigidBodyComponent:
+      BodyType: 2
+      LayerID: 3
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: true
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 8903357111601023763
+    Domain: Client
+    TagComponent:
+      Tag: Player Interact
+    Parent: 1493697703386730572
+    Children:
+      []
+    TransformComponent:
+      Position: [0.00128173642, 0.907473683, 0.680150151]
+      Rotation: [0, -0, 0]
+      Scale: [0.100000001, 0.100000001, 0.100000001]
+    ScriptComponent:
+      ScriptID: 3666860603
+      ScriptName: ThirdPersonExample.Trigger
+      Fields:
+        - ID: 3889722384
+          Name: Player
+          Type: Entity
+          Value: 1493697703386730572
+        - ID: 2606527107
+          Name: TriggerTag
+          Type: String
+          Value: Interact
+    RigidBodyComponent:
+      BodyType: 2
+      LayerID: 3
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: true
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 8972050462434305299
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [8, 0, 18.1499996]
+      Rotation: [-3.1415925, -8.74227766e-08, -3.1415925]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 9324726309280854166
+    Domain: Client
+    TagComponent:
+      Tag: control-toe-roll.r
+    Parent: 6572058614077738735
+    Children:
+      - Handle: 1082620060788506308
+    TransformComponent:
+      Position: [-0.170945093, 0.0259902477, 0.245789275]
+      Rotation: [-1.57079601, -2.38418579e-07, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 9386482344517441907
+    Domain: Client
+    TagComponent:
+      Tag: Knight_Head
+    Parent: 7495438870351659624
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+    SubmeshComponent:
+      AssetID: 10507952110125455248
+      SubmeshIndex: 3
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 9445228670875928029
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 6640044406440491631
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 4]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 9465458894061352229
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, -1.90734863e-06]
+      Rotation: [0, -1.57045102, 0]
+      Scale: [0.999995291, 1, 0.999995291]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 9491259275768855388
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [10, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 9544283446609898861
+    Domain: Client
+    TagComponent:
+      Tag: hips
+    Parent: 6572058614077738735
+    Children:
+      - Handle: 9882792735733865460
+      - Handle: 7212738143169438930
+      - Handle: 12609691079273350418
+    TransformComponent:
+      Position: [-5.76314009e-22, 0.392063767, 3.84186087e-16]
+      Rotation: [0, 0.0863423347, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 9561582469919180356
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, -12]
+      Rotation: [0, -1.57045102, 0]
+      Scale: [0.99999994, 1, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 9607394942220150707
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 6.80000019]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 2.375, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 9686054546188877591
+    Domain: Client
+    TagComponent:
+      Tag: heelIK.r
+    Parent: 9773887744276412732
+    Children:
+      []
+    TransformComponent:
+      Position: [7.39530437e-10, 0.165649965, 1.51518815e-08]
+      Rotation: [-0.803619146, 0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 9773887744276412732
+    Domain: Client
+    TagComponent:
+      Tag: control-foot-roll.r
+    Parent: 1082620060788506308
+    Children:
+      - Handle: 9686054546188877591
+      - Handle: 7861100911325252569
+    TransformComponent:
+      Position: [1.40153666e-08, 0.213436022, -5.23748156e-10]
+      Rotation: [0.803619146, 0.0001912117, 3.14114308]
+      Scale: [0.999999881, 0.999999881, 0.999999881]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 9780169277107467921
+    Domain: Client
+    TagComponent:
+      Tag: Back
+    Parent: 15027096027435302813
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 1.74743569, -0.641884327]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.180000007, 1.48602223, 3.01972842]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 9786150482489758660
+    Domain: Client
+    TagComponent:
+      Tag: Knight_ArmLeft
+    Parent: 7495438870351659624
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+    SubmeshComponent:
+      AssetID: 10507952110125455248
+      SubmeshIndex: 0
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 9787961379839965453
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1498528, 0, 6]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 9882792735733865460
+    Domain: Client
+    TagComponent:
+      Tag: spine
+    Parent: 9544283446609898861
+    Children:
+      - Handle: 1161324507303753496
+    TransformComponent:
+      Position: [-4.36902976e-23, 0.191977501, -8.8817842e-16]
+      Rotation: [0.0723810196, -0.0061404705, 0.00584030151]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 10101345327844864420
+    Domain: Client
+    TagComponent:
+      Tag: Leg
+    Parent: 15027096027435302813
+    Children:
+      []
+    TransformComponent:
+      Position: [-1.35298347, 0.404298306, 0.603854179]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.188693747, 0.781361878, 0.190883815]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 10231691038815274199
+    Domain: Client
+    TagComponent:
+      Tag: elbowIK.r
+    Parent: 6572058614077738735
+    Children:
+      []
+    TransformComponent:
+      Position: [-0.453507155, 1.10676086, -0.588859618]
+      Rotation: [-1.57079613, -2.38418579e-07, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 10368772840507680589
+    Domain: Client
+    TagComponent:
+      Tag: Interact
+    Parent: 17969015152606655639
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 10020883473318137388
+      Entity: 6341607458348986104
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [0.999999702, 1, 0.999999702]
+    RigidBodyComponent:
+      BodyType: 2
+      LayerID: 3
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: true
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    SphereColliderComponent:
+      Radius: 0.600000024
+      Offset: [0, 0, 0.25]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 10655648926700917728
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_B
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 7209251785265234620
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 10688268568959754427
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, 7.99999809]
+      Rotation: [0, -1.57045102, 0]
+      Scale: [0.999993026, 1, 0.999993026]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 10773354849535344985
+    Domain: Client
+    TagComponent:
+      Tag: Door
+    Parent: 0
+    Children:
+      []
+    TransformComponent:
+      Position: [-17.8728046, 0, 4.92362309]
+      Rotation: [0, 1.57079637, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 17221404812161725890
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 10910985142469442257
+    Domain: Client
+    TagComponent:
+      Tag: Wall_decorated
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-12, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10869701420768300365
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 10946456325535970348
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, -15.9873648]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.999995649, 1, 0.999995649]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 11263488717366179837
+    Domain: Client
+    TagComponent:
+      Tag: Interact
+    Parent: 12683685509994229809
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 10020883473318137388
+      Entity: 6341607458348986104
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [0.999999881, 1, 0.999999821]
+    RigidBodyComponent:
+      BodyType: 2
+      LayerID: 3
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: true
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    SphereColliderComponent:
+      Radius: 0.600000024
+      Offset: [0, 0, 0.25]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 11350819536697284783
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1498528, 0, -6]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 11395233884308593834
+    Domain: Client
+    TagComponent:
+      Tag: Steps
+    Parent: 0
+    Children:
+      - Handle: 5808970889242977559
+      - Handle: 7517104796332736089
+      - Handle: 11525656984983376723
+      - Handle: 3523624323438129379
+      - Handle: 2159476371152905152
+      - Handle: 17167100595375718125
+      - Handle: 5041750852043872463
+      - Handle: 13082086607548782226
+      - Handle: 2725508971951861895
+      - Handle: 7363945183348044890
+      - Handle: 14754012531858952411
+      - Handle: 4001935041255711294
+      - Handle: 1506508673206119835
+      - Handle: 459857267298595948
+      - Handle: 17474267997235289771
+      - Handle: 11640809329434048879
+      - Handle: 8127668628542365536
+      - Handle: 797940996732318167
+      - Handle: 8497952458841622487
+      - Handle: 9607394942220150707
+      - Handle: 2784723905462338764
+    TransformComponent:
+      Position: [6, 0, 4.02044634e-07]
+      Rotation: [0, 1.57079637, 0]
+      Scale: [1, 1, 1]
+  - Entity: 11436574948097088969
+    Domain: Client
+    TagComponent:
+      Tag: Knight_LegLeft
+    Parent: 7495438870351659624
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+    SubmeshComponent:
+      AssetID: 10507952110125455248
+      SubmeshIndex: 4
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 11522824528494078571
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-12, 0, 18.1499996]
+      Rotation: [-3.1415925, -8.74227766e-08, -3.1415925]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 11525656984983376723
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 2.4000001]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 1, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 11545712988043845024
+    Domain: Client
+    TagComponent:
+      Tag: Plate
+    Parent: 15027096027435302813
+    Children:
+      []
+    TransformComponent:
+      Position: [-0.400000006, 1.02999997, 0.100000001]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.897717059, 0.0412758142, 1.77999997]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 11640809329434048879
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 4]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 1.5, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 11717287338654212657
+    Domain: Client
+    TagComponent:
+      Tag: head
+    Parent: 1161324507303753496
+    Children:
+      []
+    TransformComponent:
+      Position: [4.67611501e-25, 0.268796563, 0]
+      Rotation: [0.124290705, -0.0740344524, -0.00704240799]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 11833507820783103640
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 16.0126324]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.999988735, 1, 0.999988735]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 12009785544084803560
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 6.15681458]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 12098595758613643679
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-14.1499996, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 12099340942764675134
+    Domain: Client
+    TagComponent:
+      Tag: Camera
+    Parent: 0
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 1.70000005, -2]
+      Rotation: [0, 3.14159274, 0]
+      Scale: [1, 1, 1]
+    ScriptComponent:
+      ScriptID: 2270050778
+      ScriptName: ThirdPersonExample.OverShoulderCamera
+      Fields:
+        - ID: 3456511295
+          Name: Player
+          Type: Entity
+          Value: 1493697703386730572
+        - ID: 3214182610
+          Name: DistanceFromPlayer
+          Type: Float
+          Value: 3.5
+        - ID: 3757378719
+          Name: MaxPitchDegrees
+          Type: Float
+          Value: 30
+        - ID: 1072483039
+          Name: OrbitVerticalOffset
+          Type: Float
+          Value: 2
+        - ID: 329360147
+          Name: YawOffsetDegrees
+          Type: Float
+          Value: 30
+        - ID: 1292115233
+          Name: MinPitchDegrees
+          Type: Float
+          Value: -27
+        - ID: 2574021282
+          Name: MouseSensitivity
+          Type: Float
+          Value: 1
+    CameraComponent:
+      Camera:
+        ProjectionType: 0
+        PerspectiveFOV: 60.0000038
+        PerspectiveNear: 0.100000001
+        PerspectiveFar: 1000
+        OrthographicSize: 10
+        OrthographicNear: -1
+        OrthographicFar: 1
+      Primary: true
+    CharacterControllerComponent:
+      Layer: 0
+      DisableGravity: true
+      ControlMovementInAir: true
+      ControlRotationInAir: true
+      SlopeLimit: 60
+      StepOffset: 0.5
+    SphereColliderComponent:
+      Radius: 0.5
+      Offset: [0, 0, 0]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 12385914183054214945
+    Domain: Client
+    TagComponent:
+      Tag: Wall Collider
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.3999996, 2, 1]
+      Rotation: [0, 1.57079637, 0]
+      Scale: [38, 4, 1]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0
+  - Entity: 12431505418383781224
+    Domain: Client
+    TagComponent:
+      Tag: Leg
+    Parent: 15027096027435302813
+    Children:
+      []
+    TransformComponent:
+      Position: [1.35259914, 0.404298306, 0.598248482]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.188693747, 0.781361878, 0.190883815]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 12482820687034877369
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 2.15681458]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 12537440611475512932
+    Domain: Client
+    TagComponent:
+      Tag: Directional Light
+    Parent: 16143639271497988133
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [-1.52122915, 0.0146606453, 2.52671313]
+      Scale: [0.999999881, 0.99999994, 1]
+    DirectionalLightComponent:
+      Intensity: 1
+      Radiance: [1, 1, 1]
+      CastShadows: true
+      SoftShadows: true
+      LightSize: 0.5
+      ShadowAmount: 1
+  - Entity: 12580925893979743963
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 0
+    Children:
+      []
+    TransformComponent:
+      Position: [14, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 12609691079273350418
+    Domain: Client
+    TagComponent:
+      Tag: upperleg.r
+    Parent: 9544283446609898861
+    Children:
+      - Handle: 3230616889331275695
+    TransformComponent:
+      Position: [-0.170945048, 0.11358726, 5.32467581e-09]
+      Rotation: [3.02515054, -0.0664174557, -0.0551831722]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 12669813420630604884
+    Domain: Client
+    TagComponent:
+      Tag: elbowIK.l
+    Parent: 6572058614077738735
+    Children:
+      []
+    TransformComponent:
+      Position: [0.453507453, 1.10676086, -0.58885932]
+      Rotation: [-1.57079613, -2.38418579e-07, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 12683685509994229809
+    Domain: Client
+    TagComponent:
+      Tag: Ammo Box
+    Parent: 0
+    Children:
+      - Handle: 11263488717366179837
+    TransformComponent:
+      Position: [17.4519386, -0.00572420657, -5.63469028]
+      Rotation: [0, -1.26168966, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 15158814570223635596
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 1
+      LayerID: 2
+      EnableDynamicTypeChange: true
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    BoxColliderComponent:
+      Offset: [0, 0.200000003, 0]
+      HalfSize: [0.200000003, 0.200000003, 0.200000003]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 12961339385002921204
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [2, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 13046301131844906254
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 4.01263237]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.999991, 1, 0.999991]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 13082086607548782226
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 0.400000006]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 0.375, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 13400495512616798910
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1498528, 0, 2]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 13486594544697522666
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, -18.148325]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 13530256278822637030
+    Domain: Client
+    TagComponent:
+      Tag: Interact
+    Parent: 981327728349531774
+    Children:
+      []
+    PrefabComponent:
+      Prefab: 10020883473318137388
+      Entity: 6341607458348986104
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 0.999999881]
+    RigidBodyComponent:
+      BodyType: 2
+      LayerID: 3
+      EnableDynamicTypeChange: false
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: true
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    SphereColliderComponent:
+      Radius: 0.600000024
+      Offset: [0, 0, 0.25]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 13911868869511373081
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 12.0126324]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.999988735, 1, 0.999988735]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 13965102360179020440
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 18.1499996]
+      Rotation: [-3.1415925, -8.74227766e-08, -3.1415925]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 14027546157130849843
+    Domain: Client
+    TagComponent:
+      Tag: toes.l
+    Parent: 8405197348491263585
+    Children:
+      []
+    TransformComponent:
+      Position: [-1.61490155e-10, 0.165650025, 8.79763817e-10]
+      Rotation: [-2.33797336, 0.000224590302, -3.14149714]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 14051217456792152456
+    Domain: Client
+    TagComponent:
+      Tag: Sky Light
+    Parent: 16143639271497988133
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    SkyLightComponent:
+      EnvironmentMap: 0
+      Intensity: 1
+      Lod: 0
+      DynamicSky: true
+      TurbidityAzimuthInclination: [2, 0, 0]
+  - Entity: 14243010272651336810
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-10.1499996, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 14607073299430648290
+    Domain: Client
+    TagComponent:
+      Tag: upperarm.r
+    Parent: 1161324507303753496
+    Children:
+      - Handle: 8436304259654942333
+    TransformComponent:
+      Position: [-0.212007329, 0.134132147, 7.46996918e-08]
+      Rotation: [-1.14631903, 1.00001645, 1.14514375]
+      Scale: [1.00000012, 1.00000012, 1.00000012]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 14639478740971843636
+    Domain: Client
+    TagComponent:
+      Tag: Knight_Cape
+    Parent: 1161324507303753496
+    Children:
+      []
+    TransformComponent:
+      Position: [8.47504289e-09, 0.243262291, -1.35507435e-07]
+      Rotation: [-1.44355017e-08, 7.4505806e-09, -3.72529296e-09]
+      Scale: [1, 1, 0.99999994]
+    MeshTagComponent:
+      EntityID: 0
+    SubmeshComponent:
+      AssetID: 10507952110125455248
+      SubmeshIndex: 6
+      MaterialTable:
+        0: 0
+      Visible: false
+  - Entity: 14754012531858952411
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 6]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 2.125, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 15027096027435302813
+    Domain: Client
+    TagComponent:
+      Tag: Workbench
+    Parent: 0
+    Children:
+      - Handle: 9780169277107467921
+      - Handle: 8163190694553236411
+      - Handle: 11545712988043845024
+      - Handle: 10101345327844864420
+      - Handle: 1191081748078984977
+      - Handle: 7534904012252567617
+      - Handle: 12431505418383781224
+    TransformComponent:
+      Position: [4.65392876, 0, 9.84029579]
+      Rotation: [0, -1.57079637, 0]
+      Scale: [0.800000012, 0.800000012, 0.800000012]
+    StaticMeshComponent:
+      AssetID: 4121616649471341695
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 15356235526483542978
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 10.1568146]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 15384589418735148424
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [5.85000038, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 15388471343640443282
+    Domain: Client
+    TagComponent:
+      Tag: toes.r
+    Parent: 8347257189325128918
+    Children:
+      []
+    TransformComponent:
+      Position: [-1.61490821e-10, 0.165650025, 2.84603985e-09]
+      Rotation: [-2.33797336, 0.00022482872, -3.14149737]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 15477453378445958461
+    Domain: Client
+    TagComponent:
+      Tag: heelIK.l
+    Parent: 127202571187860916
+    Children:
+      []
+    TransformComponent:
+      Position: [7.39533546e-10, 0.165649951, -5.83864335e-09]
+      Rotation: [-0.803619146, 0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 15971529724875756257
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1498528, 0, 10]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16143639271497988133
+    Domain: Client
+    TagComponent:
+      Tag: Lighting
+    Parent: 0
+    Children:
+      - Handle: 12537440611475512932
+      - Handle: 14051217456792152456
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
+  - Entity: 16179573496956826428
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-2, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16206387073716725891
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-4, 0, 18.1499996]
+      Rotation: [-3.1415925, -8.74227766e-08, -3.1415925]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16229525576276209724
+    Domain: Client
+    TagComponent:
+      Tag: IK-toe.r
+    Parent: 1082620060788506308
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 16295992718327350072
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [12, 0, -18.148325]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16358617099102995255
+    Domain: Client
+    TagComponent:
+      Tag: Knight_ArmRight
+    Parent: 7495438870351659624
+    Children:
+      []
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+    SubmeshComponent:
+      AssetID: 10507952110125455248
+      SubmeshIndex: 1
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16465620520653371198
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [16, 0, 18.1499996]
+      Rotation: [-3.1415925, -8.74227766e-08, -3.1415925]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16527921851118015752
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, -10]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16564275908347356489
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-18.1499996, 0, 0.0126304626]
+      Rotation: [0, 1.57045102, 0]
+      Scale: [0.999991, 1, 0.999991]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16594661301305067360
+    Domain: Client
+    TagComponent:
+      Tag: control-heel-roll.l
+    Parent: 17041084971311886208
+    Children:
+      - Handle: 127202571187860916
+      - Handle: 7135799063973727480
+    TransformComponent:
+      Position: [1.90583336e-08, 0.362832546, -9.01382746e-10]
+      Rotation: [0, 2.38418579e-07, -2.80318499]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 16595818175627364251
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-2.14999962, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16701721384991198917
+    Domain: Client
+    TagComponent:
+      Tag: handIK.l
+    Parent: 6572058614077738735
+    Children:
+      []
+    TransformComponent:
+      Position: [0.520840645, 0.788312078, -0.0576373748]
+      Rotation: [0.00104427338, -1.8367846, 3.14079452]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 16757775942952571430
+    Domain: Client
+    TagComponent:
+      Tag: lowerleg.l
+    Parent: 7212738143169438930
+    Children:
+      - Handle: 8405197348491263585
+    TransformComponent:
+      Position: [-1.11940182e-08, 0.22707741, -2.32075603e-08]
+      Rotation: [0.3937428, 2.38418579e-07, -2.38418579e-07]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 16781630625416529644
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-6, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16920681188775174750
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [6, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 16967591239940986723
+    Domain: Client
+    TagComponent:
+      Tag: Walls
+    Parent: 0
+    Children:
+      - Handle: 5564373501537622499
+      - Handle: 17481748596814819059
+      - Handle: 2781844210467976708
+      - Handle: 16295992718327350072
+      - Handle: 3037636311278161333
+      - Handle: 17211076847479956932
+      - Handle: 331677591533185891
+      - Handle: 1938034618234059292
+      - Handle: 9561582469919180356
+      - Handle: 1477186251684523588
+      - Handle: 9465458894061352229
+      - Handle: 8214909945271830051
+      - Handle: 10688268568959754427
+      - Handle: 6336354594740988978
+      - Handle: 332835240436804294
+      - Handle: 16465620520653371198
+      - Handle: 2181607036035318938
+      - Handle: 8972050462434305299
+      - Handle: 13965102360179020440
+      - Handle: 16206387073716725891
+      - Handle: 6600609313812808451
+      - Handle: 11522824528494078571
+      - Handle: 4250791800321271395
+      - Handle: 6492726540586921117
+      - Handle: 11833507820783103640
+      - Handle: 4243487176712850036
+      - Handle: 1977054952732769512
+      - Handle: 16564275908347356489
+      - Handle: 13046301131844906254
+      - Handle: 4997183095669577394
+      - Handle: 10946456325535970348
+      - Handle: 13911868869511373081
+      - Handle: 2344752816238861133
+      - Handle: 9787961379839965453
+      - Handle: 15971529724875756257
+      - Handle: 4576669090783549313
+      - Handle: 6757707455552610226
+      - Handle: 11350819536697284783
+      - Handle: 6640044406440491631
+      - Handle: 9491259275768855388
+      - Handle: 16920681188775174750
+      - Handle: 12961339385002921204
+      - Handle: 16179573496956826428
+      - Handle: 16781630625416529644
+      - Handle: 17739896418501545832
+      - Handle: 4160046020795231369
+      - Handle: 1409539034588468657
+      - Handle: 16527921851118015752
+      - Handle: 6551119939566787299
+      - Handle: 3695052640566651513
+      - Handle: 12482820687034877369
+      - Handle: 12009785544084803560
+      - Handle: 15356235526483542978
+      - Handle: 6383796777251275958
+      - Handle: 14243010272651336810
+      - Handle: 12098595758613643679
+      - Handle: 4424440315009633758
+      - Handle: 16595818175627364251
+      - Handle: 17147396490238669766
+      - Handle: 15384589418735148424
+      - Handle: 17739686559608101709
+      - Handle: 1030159125777329199
+      - Handle: 13486594544697522666
+      - Handle: 8114350021189532570
+      - Handle: 10655648926700917728
+      - Handle: 6492465818085099380
+      - Handle: 6555846379222378124
+      - Handle: 10910985142469442257
+      - Handle: 3313472887935907014
+      - Handle: 13400495512616798910
+      - Handle: 1046480301266298484
+      - Handle: 649257299771961519
+      - Handle: 18080225499298803934
+      - Handle: 12385914183054214945
+    TransformComponent:
+      Position: [0, 0, 0]
+      Rotation: [0, 0, 0]
+      Scale: [1, 1, 1]
+  - Entity: 16967796434221657262
+    Domain: Client
+    TagComponent:
+      Tag: handslot.r
+    Parent: 7307080531487875209
+    Children:
+      []
+    TransformComponent:
+      Position: [-5.13851184e-10, 0.0961250588, -0.0575000048]
+      Rotation: [2.38418579e-07, 0, 1.57079625]
+      Scale: [0.99999994, 0.99999994, 0.99999994]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 17041084971311886208
+    Domain: Client
+    TagComponent:
+      Tag: control-toe-roll.l
+    Parent: 6572058614077738735
+    Children:
+      - Handle: 16594661301305067360
+    TransformComponent:
+      Position: [0.202182069, 0.025990257, 0.205181137]
+      Rotation: [-1.57079601, -2.38418579e-07, 0]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 17147396490238669766
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [1.85000038, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 17167100595375718125
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 2.79999995]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 1.125, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 17211076847479956932
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.1499996, 0, -16]
+      Rotation: [0, -1.57045102, 0]
+      Scale: [0.99999994, 1, 0.99999994]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 17474267997235289771
+    Domain: Client
+    TagComponent:
+      Tag: Primitive_floor
+    Parent: 11395233884308593834
+    Children:
+      []
+    TransformComponent:
+      Position: [-4.30368185, 0, 4.4000001]
+      Rotation: [0, 0, 0]
+      Scale: [0.5, 1.625, 0.100000001]
+    StaticMeshComponent:
+      AssetID: 7623609278401711842
+      MaterialTable:
+        0: 0
+      Visible: true
+    BoxColliderComponent:
+      Offset: [0, 0.5, 0]
+      HalfSize: [2, 0.5, 2]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 17481748596814819059
+    Domain: Client
+    TagComponent:
+      Tag: Wall
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [4, 0, -18.148325]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 10955635232759700792
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 17739686559608101709
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [9.9575491, 0, 18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 17739896418501545832
+    Domain: Client
+    TagComponent:
+      Tag: Pillar_A
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [-10, 0, -18.1499996]
+      Rotation: [0, -0, 0]
+      Scale: [1, 1, 1]
+    StaticMeshComponent:
+      AssetID: 1432437442017206635
+      MaterialTable:
+        0: 0
+      Visible: true
+  - Entity: 17969015152606655639
+    Domain: Client
+    TagComponent:
+      Tag: Pistol
+    Parent: 0
+    Children:
+      - Handle: 10368772840507680589
+      - Handle: 18393274878032811417
+    TransformComponent:
+      Position: [4.51319933, 1.02430809, 9.25050545]
+      Rotation: [0.211712226, 0.0201341659, -1.54148197]
+      Scale: [1, 1.00000024, 1.00000024]
+    StaticMeshComponent:
+      AssetID: 7679288095843405373
+      MaterialTable:
+        0: 0
+      Visible: true
+    RigidBodyComponent:
+      BodyType: 1
+      LayerID: 2
+      EnableDynamicTypeChange: true
+      Mass: 1
+      LinearDrag: 0.00999999978
+      AngularDrag: 0.0500000007
+      DisableGravity: false
+      IsTrigger: false
+      CollisionDetection: 0
+      InitialLinearVelocity: [0, 0, 0]
+      InitialAngularVelocity: [0, 0, 0]
+      MaxLinearVelocity: 500
+      MaxAngularVelocity: 50
+      LockedAxes: 0
+    BoxColliderComponent:
+      Offset: [0, 0, 0.25]
+      HalfSize: [0.150000006, 0.219999999, 0.400000006]
+      Friction: 0.5
+      Restitution: 0.150000006
+  - Entity: 18070445635192166878
+    Domain: Client
+    TagComponent:
+      Tag: upperarm.l
+    Parent: 1161324507303753496
+    Children:
+      - Handle: 8257942984178061227
+    TransformComponent:
+      Position: [0.212007329, 0.134132147, 8.92130601e-08]
+      Rotation: [-0.940778255, -0.901364803, -1.30469751]
+      Scale: [1, 1, 1]
+    MeshTagComponent:
+      EntityID: 0
+  - Entity: 18080225499298803934
+    Domain: Client
+    TagComponent:
+      Tag: Wall Collider
+    Parent: 16967591239940986723
+    Children:
+      []
+    TransformComponent:
+      Position: [18.3999996, 2, 1]
+      Rotation: [0, 1.57079637, 0]
+      Scale: [38, 4, 1]
+    BoxColliderComponent:
+      Offset: [0, 0, 0]
+      HalfSize: [0.5, 0.5, 0.5]
+      Friction: 0.5
+      Restitution: 0
+  - Entity: 18393274878032811417
+    Domain: Client
+    TagComponent:
+      Tag: Muzzle
+    Parent: 17969015152606655639
+    Children:
+      []
+    TransformComponent:
+      Position: [0.00370287895, 0.124627113, 0.769158363]
+      Rotation: [0, 0, 0]
+      Scale: [0.999999523, 0.999999821, 0.999999642]
+SceneAudio:
+  MasterReverb:
+    Pre-delay: 0
+    Room size: 0.49999994
+    Damping: 0.5
+    Width: 1

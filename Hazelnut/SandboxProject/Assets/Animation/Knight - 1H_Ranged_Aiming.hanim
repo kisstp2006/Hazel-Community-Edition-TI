@@ -1,0 +1,9 @@
+Animation:
+  AnimationSource: 4256841120731152137
+  Mesh: 10507952110125455248
+  AnimationName: 1H_Ranged_Aiming
+  ExtractRootMotion: false
+  RootBoneIndex: 0
+  RootTranslationMask: [false, false, false]
+  RootRotationMask: [false, false, false]
+  DiscardRootMotion: false

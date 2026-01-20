@@ -1,0 +1,76 @@
+[submodule "Hazel/vendor/GLFW"]
+	path = Hazel/vendor/GLFW
+	url = https://github.com/TheCherno/glfw
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/imgui"]
+	path = Hazel/vendor/imgui
+	url = https://github.com/TheCherno/imgui
+    branch = docking
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/glm"]
+	path = Hazel/vendor/glm
+	url = https://github.com/g-truc/glm
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/FastNoise"]
+	path = Hazel/vendor/FastNoise
+	url = https://github.com/Auburns/FastNoise
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/Box2D"]
+	path = Hazel/vendor/Box2D
+	url = https://github.com/TheCherno/Box2D
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/msdf-atlas-gen"]
+	path = Hazel/vendor/msdf-atlas-gen
+	url = https://github.com/TheCherno/msdf-atlas-gen
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/JoltPhysics/JoltPhysics"]
+	path = Hazel/vendor/JoltPhysics/JoltPhysics
+	url = https://github.com/jrouwe/JoltPhysics
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/NFD-Extended/NFD-Extended"]
+	path = Hazel/vendor/NFD-Extended/NFD-Extended
+	url = https://github.com/btzy/nativefiledialog-extended
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/tracy/tracy"]
+	path = Hazel/vendor/tracy/tracy
+	url = https://github.com/wolfpld/tracy
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/Coral"]
+	path = Hazel/vendor/Coral
+	url = https://github.com/StudioCherno/Coral
+	branch = dev
+	ignore = dirty
+	shallow = true
+
+[submodule "Hazel/vendor/backward-cpp"]
+	path = Hazel/vendor/backward-cpp
+	url = https://github.com/bombela/backward-cpp
+	ignore = dirty
+	shallow = true
+[submodule "Hazel/vendor/JPLMiniaudioCpp/MiniaudioCpp"]
+	path = Hazel/vendor/JPLMiniaudioCpp/MiniaudioCpp
+	url = https://github.com/Jaytheway/MiniaudioCpp.git
+[submodule "Hazel/vendor/JPLSpatial/JPLSpatial"]
+	path = Hazel/vendor/JPLSpatial/JPLSpatial
+	url = https://github.com/Jaytheway/JPLSpatial.git
+[submodule "Hazel/vendor/base64"]
+	path = Hazel/vendor/base64
+	url = https://github.com/tobiaslocker/base64.git

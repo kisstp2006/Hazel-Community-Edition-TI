@@ -1,0 +1,91 @@
+name: Build
+
+on:
+  push:
+    branches: [ "master", "dev" ]
+  pull_request:
+    branches: [ "master", "dev" ]
+
+env:
+  # Path to the solution file relative to the root of the project.
+  SOLUTION_FILE_PATH: "Hazel.sln"
+  
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: [Windows, self-hosted]
+    strategy:
+      fail-fast: false
+      matrix:
+        build-configuration: [Debug, Release, Dist]
+
+    steps:
+    - name: Remove stale JPLSpatial submodule metadata (Windows)
+      shell: pwsh
+      working-directory: ${{ github.workspace }}
+      run: |
+        $p = ".git\modules\Hazel\vendor\JPLSpatial"
+        if (Test-Path $p) {
+          Write-Host "Removing $p"
+          Remove-Item -Recurse -Force $p
+        } else {
+          Write-Host "No stale metadata to remove."
+        }
+
+    - uses: actions/checkout@v4
+      with:
+        repository: 'StudioCherno/Hazel'
+        submodules: recursive
+        lfs: true
+    - uses: actions/setup-python@v4
+      with:
+        python-version: '3.12'
+    - uses: microsoft/setup-msbuild@v1.1
+      with:
+        msbuild-architecture: x64
+    - name: Setup
+      working-directory: ${{env.GITHUB_WORKSPACE}}
+      # Setup.py must be called from scripts directory
+      run: |
+        cd scripts
+        python Setup.py
+    - name: Build
+      working-directory: ${{env.GITHUB_WORKSPACE}}
+      run: MSBuild ${{env.SOLUTION_FILE_PATH}} /m /p:Configuration=${{matrix.build-configuration}} -fl -flp:logfile=logs/Build-${{matrix.build-configuration}}.log
+  build-linux:
+    runs-on: [Linux, self-hosted]
+    strategy:
+      fail-fast: false
+      matrix:
+        build-configuration: [Debug, Release]
+    steps:
+    - name: Remove stale JPLSpatial submodule metadata (Linux)
+      shell: sh
+      working-directory: ${{ github.workspace }}
+      run: |
+        set -eu
+        if [ -d ".git/modules/Hazel/vendor/JPLSpatial" ]; then
+          echo "Removing .git/modules/Hazel/vendor/JPLSpatial"
+          rm -rf ".git/modules/Hazel/vendor/JPLSpatial"
+        else
+          echo "No stale metadata to remove."
+        fi
+        
+    - uses: actions/checkout@v4
+      with:
+        repository: 'StudioCherno/Hazel'
+        submodules: recursive
+        lfs: true
+    - uses: actions/setup-dotnet@v4
+      env:
+        DOTNET_INSTALL_DIR: $HOME/.dotnet
+      with:
+        dotnet-version: '9.x.x'
+    - name: Fetch Dependencies
+      working-directory: ${{env.GITHUB_WORKSPACE}}
+      run: BUILD_PREMAKE=1 sh scripts/Linux-Fetch.sh
+    - name: Build
+      working-directory: ${{env.GITHUB_WORKSPACE}}
+      run: PREMAKE=$(realpath ./premake5) BUILD_CONFIG=${{matrix.build-configuration}} scripts/Linux-Build.sh verbose=1 CXXFLAGS=-stdlib=libc++ LDFLAGS=-stdlib=libc++

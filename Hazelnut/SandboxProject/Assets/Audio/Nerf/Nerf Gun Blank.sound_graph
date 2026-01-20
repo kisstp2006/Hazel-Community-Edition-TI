@@ -1,0 +1,338 @@
+Nodes:
+  - ID: 1685335623403452829
+    Category: Base
+    Name: Output Audio
+    Color: [1, 0.501960814, 0.501960814, 1]
+    Type: Blueprint
+    Size: [0, 0]
+    Location: "{\"location\":{\"x\":1040,\"y\":350}}"
+    Inputs:
+      - ID: 16102420293078770467
+        Name: Left
+        Type: Audio
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGAudio
+            Members:
+              Data:
+                Type: Array
+                Value:
+                  - {Type: int, Value: 0}
+      - ID: 14918558489556566719
+        Name: Right
+        Type: Audio
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGAudio
+            Members:
+              Data:
+                Type: Array
+                Value:
+                  - {Type: int, Value: 0}
+    Outputs:
+      []
+  - ID: 6719315817337050358
+    Category: Base
+    Name: Input Action
+    Color: [1, 0.501960814, 0.501960814, 1]
+    Type: Blueprint
+    Size: [0, 0]
+    Location: "{\"location\":{\"x\":186,\"y\":238}}"
+    Inputs:
+      []
+    Outputs:
+      - ID: 18205415264791011944
+        Name: Play
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+  - ID: 14459268124007763006
+    Category: Input
+    Name: Input
+    Color: [0.200000018, 0.588235319, 0.843137324, 1]
+    Type: Blueprint
+    Size: [0, 0]
+    Location: "{\"location\":{\"x\":196,\"y\":310}}"
+    Inputs:
+      []
+    Outputs:
+      - ID: 12858864405611608822
+        Name: Sounds
+        Type: AudioAsset
+        Storage: Array
+        Value:
+          Type: Array
+          Value:
+            - Type: Object
+              Value:
+                ClassName: AudioAsset
+                Value: 7143533393494149209
+            - Type: Object
+              Value:
+                ClassName: AudioAsset
+                Value: 116163480424402787
+            - Type: Object
+              Value:
+                ClassName: AudioAsset
+                Value: 16184440336103522315
+  - ID: 3500228024187179341
+    Category: Array
+    Name: Get Random (Wave)
+    Color: [0.200000018, 0.588235319, 0.843137324, 1]
+    Type: Blueprint
+    Size: [0, 0]
+    Location: "{\"location\":{\"x\":376,\"y\":238}}"
+    Inputs:
+      - ID: 5826514396211410828
+        Name: Next
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+      - ID: 1781993008629313792
+        Name: Reset
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+      - ID: 3769515926480316222
+        Name: Array
+        Type: AudioAsset
+        Storage: Array
+        Value: {Type: void, Value: "null"}
+      - ID: 644646593601174794
+        Name: Seed
+        Type: Int
+        Storage: Value
+        Value: {Type: int, Value: -1}
+    Outputs:
+      - ID: 3108355718792186435
+        Name: On Next
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+      - ID: 7360143986450601808
+        Name: On Reset
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+      - ID: 8850519133852298458
+        Name: Element
+        Type: AudioAsset
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: UUID
+            Value: 0
+  - ID: 14811370809632052715
+    Category: Base
+    Name: Wave Player
+    Color: [0.211764723, 0.811764777, 0.568627477, 1]
+    Type: Blueprint
+    Size: [0, 0]
+    Location: "{\"location\":{\"x\":640,\"y\":238}}"
+    Inputs:
+      - ID: 3809616293336731690
+        Name: Play
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+      - ID: 17297588783444272807
+        Name: Stop
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+      - ID: 3944877310389152740
+        Name: Wave Asset
+        Type: AudioAsset
+        Storage: Value
+        Value: {Type: void, Value: "null"}
+      - ID: 910228889286213154
+        Name: Start Time
+        Type: Float
+        Storage: Value
+        Value: {Type: float, Value: 0}
+      - ID: 5594771075287951135
+        Name: Loop
+        Type: Bool
+        Storage: Value
+        Value: {Type: bool, Value: false}
+      - ID: 18382622935582447525
+        Name: Number Of Loops
+        Type: Int
+        Storage: Value
+        Value: {Type: int, Value: -1}
+    Outputs:
+      - ID: 3370776342681306113
+        Name: On Play
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+      - ID: 17378719032715996797
+        Name: On Finish
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+      - ID: 1057019666336083847
+        Name: On Looped
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+      - ID: 14497586225979626450
+        Name: Playback Position
+        Type: Float
+        Storage: Value
+        Value: {Type: float, Value: 0}
+      - ID: 15558763481202052561
+        Name: Out Left
+        Type: Audio
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGAudio
+            Members:
+              Data:
+                Type: Array
+                Value:
+                  - {Type: int, Value: 0}
+      - ID: 1943516484870375443
+        Name: Out Right
+        Type: Audio
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGAudio
+            Members:
+              Data:
+                Type: Array
+                Value:
+                  - {Type: int, Value: 0}
+  - ID: 2224923560508102047
+    Category: Base
+    Name: On Finished
+    Color: [1, 0.501960814, 0.501960814, 1]
+    Type: Blueprint
+    Size: [0, 0]
+    Location: "{\"location\":{\"x\":1032,\"y\":262}}"
+    Inputs:
+      - ID: 7888912795366400971
+        Name: On Finished
+        Type: Flow
+        Storage: Value
+        Value:
+          Type: Object
+          Value:
+            ClassName: TSGFlow
+            Members: ~
+    Outputs:
+      []
+Links:
+  - ID: 12455202922984705312
+    StartPinID: 18205415264791011944
+    EndPinID: 5826514396211410828
+    Color: [0.784313798, 0.784313798, 0.784313798, 1]
+  - ID: 1822573952360751321
+    StartPinID: 12858864405611608822
+    EndPinID: 3769515926480316222
+    Color: [0.200000018, 0.588235319, 0.843137324, 1]
+  - ID: 6057114713558985651
+    StartPinID: 8850519133852298458
+    EndPinID: 3944877310389152740
+    Color: [0.200000018, 0.588235319, 0.843137324, 1]
+  - ID: 16340579109518166754
+    StartPinID: 3108355718792186435
+    EndPinID: 3809616293336731690
+    Color: [0.784313798, 0.784313798, 0.784313798, 1]
+  - ID: 17028108713533949450
+    StartPinID: 15558763481202052561
+    EndPinID: 16102420293078770467
+    Color: [0.400000036, 0.800000072, 0.639215708, 1]
+  - ID: 13143240044402791364
+    StartPinID: 1943516484870375443
+    EndPinID: 14918558489556566719
+    Color: [0.400000036, 0.800000072, 0.639215708, 1]
+  - ID: 12194528029814412219
+    StartPinID: 17378719032715996797
+    EndPinID: 7888912795366400971
+    Color: [0.784313798, 0.784313798, 0.784313798, 1]
+GraphInputs:
+  Type: Object
+  Value:
+    ClassName: PropertySet
+    Members:
+      Sounds:
+        Type: Array
+        Value:
+          - Type: Object
+            Value:
+              ClassName: AudioAsset
+              Value: 7143533393494149209
+          - Type: Object
+            Value:
+              ClassName: AudioAsset
+              Value: 116163480424402787
+          - Type: Object
+            Value:
+              ClassName: AudioAsset
+              Value: 16184440336103522315
+GraphOutputs:
+  Type: Object
+  Value:
+    ClassName: PropertySet
+    Members: ~
+LocalVariables:
+  Type: Object
+  Value:
+    ClassName: PropertySet
+    Members: ~
+GraphState: "{\"nodes\":{\"node:14459268124007763006\":{\"location\":{\"x\":196,\"y\":310}},\"node:14811370809632052715\":{\"location\":{\"x\":640,\"y\":238}},\"node:1685335623403452829\":{\"location\":{\"x\":1040,\"y\":350}},\"node:2224923560508102047\":{\"location\":{\"x\":1032,\"y\":262}},\"node:3500228024187179341\":{\"location\":{\"x\":376,\"y\":238}},\"node:6719315817337050358\":{\"location\":{\"x\":186,\"y\":238}}},\"selection\":null,\"view\":{\"scroll\":{\"x\":226.932968139648438,\"y\":38.3995323181152344},\"visible_rect\":{\"max\":{\"x\":1204.5,\"y\":686.7332763671875},\"min\":{\"x\":137.499984741210938,\"y\":23.2664966583251953}},\"zoom\":1.65042173862457275}}"
+Waves:
+  - WaveAssetHandle: 7143533393494149209
+  - WaveAssetHandle: 116163480424402787
+  - WaveAssetHandle: 16184440336103522315
+CachedPrototype: SandboxProject\Cache\SoundGraph\sound_graph_cache_Nerf Gun Blank
