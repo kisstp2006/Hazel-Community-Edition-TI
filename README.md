@@ -1,5 +1,5 @@
 # Hazel
-Hazel Engine private development repository.
+Hazel Engine Community Edition development repository.
 
 Latest Release: **2024.1**
 
