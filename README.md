@@ -1,4 +1,4 @@
-# Hazel
+# Hazel  Community Edition
 Hazel Engine Community Edition development repository.
 
 Latest Release: **2024.1**
